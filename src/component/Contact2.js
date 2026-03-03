@@ -13,7 +13,7 @@ const Contact = () => {
               <div className="text">
                 <h5>Our Address</h5>
                 <p>
-                  3rd floor, Adishakti Constructions, Fire Brigade Station, opposite of Fire Brigade, Shastri Nagar, Shahapur, Belagavi, Karnataka 590001
+                  3rd floor, Adishakti Constructions, Fire Brigade Station, opposite of Fire Brigade Goaves, Shastri Nagar, Shahapur, Belagavi, Karnataka 590001
                 </p>
               </div>
             </div>
