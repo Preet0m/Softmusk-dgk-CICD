@@ -28,9 +28,7 @@ const Footer = () => {
           <div className="col">
             <h5>Softmusk Info Pvt. Ltd. (Head Branch)</h5>
             <h6 className='bss__footer'>_</h6>
-            <p>3rd Floor, FS Plaza, Beside Tata Goldplus,
-              Near Mahaveer Bhavan, Khanapur Rd, Tilakwadi,
-              Belgaum, Karnataka 590006
+            <p>3rd floor, Adishakti Constructions, Fire Brigade Station, opposite of Fire Brigade, Shastri Nagar, Shahapur, Belagavi, Karnataka 590001
               <h5>Nipani Branch</h5>
               <p>KSRTC BUSTAND, NEAR, opp. SBI ATM, Nipani, Karnataka 591237</p>
               +91 8971020906 / +91 9591211023
