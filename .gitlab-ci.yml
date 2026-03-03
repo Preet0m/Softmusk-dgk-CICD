@@ -22,4 +22,4 @@ deploy:
     - taskkill /F /IM nginx.exe || exit 0
     - start nginx
   only:
-    - main
+    - master
