@@ -1,25 +1,16 @@
 stages:
-  - build
   - deploy
-
-build:
-  stage: build
-  tags:
-    - windows
-  script:
-    - npm install
-    - npm run build
-  artifacts:
-    paths:
-      - build/
 
 deploy:
   stage: deploy
   tags:
     - windows
   script:
-    - xcopy /E /Y build\* C:\nginx\html\softmusk\
-    - taskkill /F /IM nginx.exe || exit 0
-    - start nginx
+    - cd G:\softmusk-website-react-master
+    - git pull origin main
+    - npm install
+    - npm run build
+    - if (Test-Path "C:\nginx\html\softmusk") { Remove-Item -Recurse -Force C:\nginx\html\softmusk\* }
+    - Copy-Item -Recurse -Force build\* C:\nginx\html\softmusk\
   only:
     - master
