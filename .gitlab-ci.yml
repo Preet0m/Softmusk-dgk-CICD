@@ -7,7 +7,7 @@ deploy:
     - windows
   script:
     - cd G:\softmusk-website-react-master
-    - git pull origin main
+    - git pull origin master
     - npm install
     - npm run build
     - if (Test-Path "C:\nginx\html\softmusk") { Remove-Item -Recurse -Force C:\nginx\html\softmusk\* }
