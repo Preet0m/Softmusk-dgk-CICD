@@ -21,6 +21,7 @@ const ServiceMain = () => {
                         <li>MediMusk for Wholesale Medical Billing</li>
                         <li>MediMusk for Retail Medical Billing</li>
                         <li>MediMusk for General Distributors</li>
+                        <li>MediMusk for Hospital Management ERP</li>
                       
                       </ul>
                         </p>
