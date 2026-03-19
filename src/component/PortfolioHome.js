@@ -37,8 +37,8 @@ const PortfolioHome = () => {
                             with our clients, empowering them to analyze their 
                             business through a digital lens. Our Industry expertise 
                             include Analytics Applications, Online Retail, Travel,
-                             Healthcare, Business Information & Media, and other 
-                             emerging industries.
+                            Healthcare, Business Information & Media, and other 
+                            emerging industries.
                     </h6>
                 </div>
           

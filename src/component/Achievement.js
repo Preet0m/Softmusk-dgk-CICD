@@ -27,7 +27,7 @@ const Achievement = () => {
                                 <IoMdContacts/>
                             </div>
                             <span>
-                                <CountUp start={0} end={300} duration={3}  />
+                                <CountUp start={0} end={250} duration={3}  />
                             </span>
                             <p className='counter__title'>
                                Our Clients
@@ -40,7 +40,7 @@ const Achievement = () => {
 
                             </div>
                             <span>
-                                <CountUp start={0} end={10} duration={2}  />
+                                <CountUp start={0} end={20} duration={2}  />
                             </span>
                             <p className='counter__title'>
                                 Our Team
@@ -52,7 +52,7 @@ const Achievement = () => {
                                 <FaTrophy/>
                             </div>
                             <span>
-                                <CountUp start={0} end={10} duration={2}  />
+                                <CountUp start={0} end={100} duration={2}  />
                             </span>
                             <p className='counter__title'>
                                 Projects
@@ -64,7 +64,7 @@ const Achievement = () => {
                                 <BsFillBagCheckFill/>
                             </div>
                             <span>
-                                <CountUp start={0} end={5} duration={2}  />
+                                <CountUp start={0} end={10} duration={2}  />
                             </span>
                             <p className='counter__title'>
                                 Experience
