@@ -31,7 +31,7 @@ const Footer = () => {
             <p>3rd floor, Adishakti Constructions, Fire Brigade Station, opposite of Fire Brigade, Shastri Nagar, Shahapur, Belagavi, Karnataka 590001
               <h5>Nipani Branch</h5>
               <p>KSRTC BUSTAND, NEAR, opp. SBI ATM, Nipani, Karnataka 591237</p>
-              +91 8971020906 / +91 9591211023
+              +91 8971020906 / +91 9591211023 / +91 9742803658
             </p>
           </div>
 

@@ -9,11 +9,6 @@ import Home from './component/Home'
 import Footer from './component/Footer'
 import ClientSays from './component/ClientSays';
 
-
-
-
-
-
 function App() {
   return (
     <>

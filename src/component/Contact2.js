@@ -22,7 +22,7 @@ const Contact = () => {
               <FiPhoneCall className="contact-icon" />
               <div className="text">
                 <h5>Phone Number</h5>
-                <p>+91 8971020906 / +91 9591211023</p>
+                <p>+91 8971020906 / +91 9591211023 / +91 9742803658</p>
               </div>
             </div>
 
