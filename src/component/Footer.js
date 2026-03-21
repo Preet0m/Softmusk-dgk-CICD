@@ -26,7 +26,7 @@ const Footer = () => {
         
         <div className="col-container">
           <div className="col">
-            <h5>Softmusk Info Pvt. Ltd. (Head Branch)</h5>
+            <h5>Softmusk Info Pvt. Ltd. (Main Branch)</h5>
             <h6 className='bss__footer'>_</h6>
             <p>3rd floor, Adishakti Constructions, Fire Brigade Station, opposite of Fire Brigade, Shastri Nagar, Shahapur, Belagavi, Karnataka 590001
               <h5>Nipani Branch</h5>
