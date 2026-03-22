@@ -23,7 +23,7 @@ const data = [
   {
     name: 'Topovan Of Shri Kumarswamiji',
     mname: 'Dharwad',
-    review: 'Nice work and totally satisfied. Softmusk Info Private Ltd. provides good work. Thank you team and company.'
+    review: 'Nice work and totally satisfied. Softmusk provides good work. Thank you team and company.'
   },
 ];
 
