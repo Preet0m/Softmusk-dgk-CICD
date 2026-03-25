@@ -8,7 +8,7 @@ const data = [
   {
     name: 'CEO',
     mname: 'M/s S G INDUSTRIES',
-    review: 'Best design & development for industrial level websites and services. Nice team work and support. Thanks, Softmusk & Team.'
+    review: 'Best design & development for industrial level websites and services. Nice team work and support. Thanks, Softmusk Info & Team.'
   },
   {
     name: 'TPO Jain College of Enginnering, Belagavi',
