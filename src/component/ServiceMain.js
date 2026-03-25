@@ -40,12 +40,13 @@ const ServiceMain = () => {
                     </div>
 
                     <div className='s-single'>
-                        <h2>Business Consulting</h2>
+                        <h2>Smart Industry (IIoT)</h2>
                         <p className='tittle_t'>
                         <ul>
-                        <li>Custom Corporate Training</li>
-                        <li>Onsite Business Seminars</li>
-                        <li>Web-based Marketing Services</li>
+                        <li>Sensor & Device Integration</li>
+                        <li>Real-Time Monitoring Dashboard</li>
+                        <li>Predictive Maintenance</li>
+                        <li>Industrial Automation Systems</li>
                       </ul>
                         </p>
                     </div>
