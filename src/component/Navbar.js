@@ -29,7 +29,7 @@ const Navbar = () => {
                 </li>
                 <li>
                   <BsTelephone className="iconk phone-icon" />
-                  +91 8971020906, +91 9591211023, +91 9742803658
+                  +91 8971020906, +91 9591211023
                 </li>
                 <li>
                   <FaRegPaperPlane className="iconk mail-icon" />
