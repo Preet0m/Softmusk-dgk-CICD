@@ -51,12 +51,12 @@ const ServiceMain = () => {
                     </div>
 
                     <div className='s-single'>
-                        <h2>Branding</h2>
+                        <h2>Cloud Automation Services</h2>
                         <p className='tittle_t'>
                         <ul>
-                        <li>Logo Creation</li>
-                        <li>Video/Photo Editing</li>
-                        <li>Banners/Brouchers Design</li>
+                        <li>Infrastructure as Code (IaC)</li>
+                        <li>Automated Deployment & Scaling</li>
+                        <li>Cloud Monitoring & Optimization</li>
                       </ul>
                         </p>
                     </div>
