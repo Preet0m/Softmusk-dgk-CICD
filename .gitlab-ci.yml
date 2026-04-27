@@ -50,3 +50,4 @@ deploy_to_ec2:
 
   only:
     - master
+    # Set environment variables in GitLab CI/CD settings:
